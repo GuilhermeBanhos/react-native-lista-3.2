@@ -1,0 +1,1 @@
+# react-native-lista-3.2
